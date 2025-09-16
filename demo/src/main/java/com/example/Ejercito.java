@@ -3,7 +3,7 @@ package com.example;
 // Clase abstracta que representa cualquier tipo de ejército/unidad
 public abstract class Ejercito {
     private String nombre;   
-    private double vida;        // ahora double para manejar fracciones de daño
+    private double vida;        
     private boolean vivo;   
     private IArma arma;      
     private IDefensa defensa; 

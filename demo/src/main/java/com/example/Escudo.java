@@ -22,7 +22,7 @@ public class Escudo implements IDefensa {
     // Aplica la reducción de daño y devuelve el daño neto (double)
     @Override
     public double aplicar(double danioEntrante) {
-        // No redondeamos: devolvemos el valor fraccionado
+        //se devuelve el valor fraccionado
         double neto = danioEntrante * (1.0 - porcentaje);
         return Math.max(0.0, neto); 
     }
