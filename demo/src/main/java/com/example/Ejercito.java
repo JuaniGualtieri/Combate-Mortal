@@ -3,7 +3,7 @@ package com.example;
 // Clase abstracta que representa cualquier tipo de ejército/unidad
 public abstract class Ejercito {
     private String nombre;   
-    private double vida;        // ahora double para manejar fracciones de daño
+    private double vida;        
     private boolean vivo;   
     private IArma arma;      
     private IDefensa defensa; 
@@ -41,7 +41,7 @@ public abstract class Ejercito {
     // Disparo normal
     public void disparar(Ejercito objetivo) {
         int danio = (arma != null) ? arma.usar() : 0;
-        objetivo.recibirDisparo(danio); // int se amplía a double automáticamente
+        objetivo.recibirDisparo(danio); 
     }
 
     // Disparo con potencia extra (sobrecarga del método anterior)

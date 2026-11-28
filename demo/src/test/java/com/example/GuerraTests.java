@@ -20,7 +20,7 @@ public class GuerraTests {
         // Comprobar que Chuck sigue vivo
         assertTrue(chuck.estaVivo());
         // Comprobar que su vida sigue siendo Integer.MAX_VALUE
-        assertEquals(Integer.MAX_VALUE, chuck.getVida(), EPS); // EPS usado para evitar warning
+        assertEquals(Integer.MAX_VALUE, chuck.getVida(), EPS); 
     }
 
     @Test
