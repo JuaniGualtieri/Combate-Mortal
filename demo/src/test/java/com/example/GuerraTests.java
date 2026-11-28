@@ -71,6 +71,12 @@ public class GuerraTests {
         // Soldado dispara al tanque
         Soldado s = new Soldado("S1", new ArmaRifle(1, 1));
         s.disparar(tanque);
+        s.disparar(tanque);
+    s.disparar(tanque);
+    s.disparar(tanque);
+s.disparar(tanque);
+s.disparar(tanque);
+
 
         // Tanque debería sobrevivir
         assertTrue(tanque.estaVivo());
